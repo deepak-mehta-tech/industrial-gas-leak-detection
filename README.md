@@ -211,12 +211,8 @@ industrial-gas-leak-detection/
 ├── README.md
 │
 ├── code/
-│   ├── STM32/
-│   │   └── stm32_gas_detection.ino
-│   │
-│   ├── ESP8266/
-│   │   └── esp8266_mqtt_gateway.ino
-│   │
+│   ├── nodemcu.ino
+│   ├── stm32.ino
 │   └── libraries_required.md
 │
 ├── hardware/
