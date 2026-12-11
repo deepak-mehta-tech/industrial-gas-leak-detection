@@ -179,8 +179,6 @@ The MQTT broker receives the published sensor information, allowing the mobile m
 | LED 3 (Temperature) | PB14 |
 | LED 4 (Defined in Code) | PB15 |
 | Buzzer | PA15 |
-| I2C SCL (reserved) | PB6 |
-| I2C SDA (reserved) | PB7 |
 
 ### ESP8266 Pin Configuration
 
