@@ -86,14 +86,6 @@ Refer to [libraries_required.md](code/libraries_required.md) for the software an
 
 ## Project Images
 
-### System Architecture
-
-![System Block Diagram](images/block_diagram.jpg)
-
-### Circuit Diagram
-
-![Circuit Diagram](images/circuit_diagram.jpg)
-
 ### Hardware Prototype
 
 ![1](images/prototype_1.jpg)
@@ -124,7 +116,7 @@ Refer to [libraries_required.md](code/libraries_required.md) for the software an
 
 ![DHT22 Sensor](images/dht22_sensor.jpg)
 
-**DHT22 Temperature and Humidity Sensor**
+**FTDI Module**
 
 ![FTDI Module](images/ftdi_module.jpg)
 
