@@ -65,6 +65,3 @@ The following components are used in the Industrial Gas Leak Detection and Alert
 
 UART communication is configured at 9600 baud.
 
-## Note
-
-The BME280 sensor interface is present in the STM32 source code, but its initialization and reading functions are commented out in the submitted firmware.
