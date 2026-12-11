@@ -10,10 +10,8 @@
 
 | Library | Purpose |
 |---|---|
-| Wire | I2C communication |
-| Adafruit Unified Sensor | Sensor support |
-| Adafruit BME280 | BME280 sensor library |
-| DHT sensor library | DHT22 temperature and humidity readings |
+| HardwareSerial | Hardware UART communication
+| DHT | DHT22 temperature and humidity readings |
 
 ## ESP8266 Libraries
 
